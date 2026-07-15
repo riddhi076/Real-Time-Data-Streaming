@@ -1,6 +1,6 @@
 Intern Credentials
 
-Intern ID : CITS7243, Name: Riddhi Bhsuhan Mhapankar, Domain: Data Analytics.
+Intern ID : CITS7243, Name: Riddhi Bhushan Mhapankar, Domain: Data Analytics.
 
 Project Name: Real-Time-Data-Streaming
 
